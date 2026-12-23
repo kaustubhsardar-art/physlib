@@ -970,6 +970,7 @@ public import PhyslibAlpha.Relativity.General.Metrics.Toroidal.KretschmannValue
 public import PhyslibAlpha.Relativity.General.Metrics.Toroidal.ReissnerNordstrom
 public import PhyslibAlpha.Relativity.General.Metrics.Toroidal.RicciCurv
 public import PhyslibAlpha.Relativity.General.Metrics.Toroidal.RiemannCurv
+public import PhyslibAlpha.Relativity.General.Raychaudhuri
 public import PhyslibAlpha.Relativity.General.Ricci.Basic
 public import PhyslibAlpha.Relativity.General.Ricci.OfRiemann
 public import PhyslibAlpha.Relativity.General.Ricci.Scalar
