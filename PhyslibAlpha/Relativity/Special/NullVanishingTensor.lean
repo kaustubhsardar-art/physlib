@@ -96,7 +96,7 @@ lemma eq_smul_eta (S : Fin 4 → Fin 4 → ℝ) (hS : ∀ i j, S i j = S j i)
   have e23 := ev (Real.sqrt 2) 0 1 1 (by nlinarith)
   rw [quadForm_vec] at e1p e1m e2p e2m e3p e3m e12 e13 e23
   norm_num at e1p e1m e2p e2m e3p e3m
-  simp only [hS 1 0, hS 2 0, hS 3 0, hS 2 1, hS 3 1, hS 3 2] at e1p e1m e2p e2m e3p e3m
+  simp only [hS 1 0, hS 2 0, hS 3 0] at e1p e1m e2p e2m e3p e3m
   simp only [hS 1 0, hS 2 0, hS 3 0, hS 2 1, hS 3 1, hS 3 2] at e12 e13 e23
   have a01 : S 0 1 = 0 := by linarith
   have a02 : S 0 2 = 0 := by linarith
