@@ -492,6 +492,7 @@ public import PhyslibAlpha.Particles.QED.JetCompleteness
 public import PhyslibAlpha.Particles.QED.Lagrangian
 public import PhyslibAlpha.Particles.QED.LorentzInvariance
 public import PhyslibAlpha.Particles.QED.MassDimension
+public import PhyslibAlpha.Particles.StandardModel.ElectroweakMasses
 public import PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.Basic
 public import PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.GaugeAlgebraAction
 public import PhyslibAlpha.Particles.StandardModel.Fermions.DownSinglet.MatterField
