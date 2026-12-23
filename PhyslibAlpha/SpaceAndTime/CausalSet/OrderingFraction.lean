@@ -42,7 +42,8 @@ way, so exactly half of all permutations relate them in a given direction, match
 
 ## iv. References
 
-- D. A. Meyer, *The dimension of causal sets*, PhD thesis, MIT (1988).
+- L. Bombelli, J. Lee, D. Meyer and R. D. Sorkin, *Space-time as a causal set*,
+  Phys. Rev. Lett. 59 (1987) 521.
 - J. Myrheim, *Statistical geometry*, CERN preprint TH-2538 (1978).
 
 -/
