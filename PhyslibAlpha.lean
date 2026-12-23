@@ -301,6 +301,7 @@ public import PhyslibAlpha.KineticTheory.VelocityDistribution.Moments
 public import PhyslibAlpha.LatticeQFT.OpenSquareLattice.Basic
 public import PhyslibAlpha.LatticeQFT.OpenSquareLattice.HodgeDecomposition
 public import PhyslibAlpha.LatticeQFT.OpenSquareLattice.SpanningTree
+public import PhyslibAlpha.LatticeQFT.QuantumLink.Rishon
 public import PhyslibAlpha.LatticeQFT.WilsonLoop
 public import PhyslibAlpha.Mathematics.AlgebraGeneration
 public import PhyslibAlpha.Mathematics.AlgebraRepresentation
