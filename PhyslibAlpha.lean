@@ -999,6 +999,7 @@ public import PhyslibAlpha.Relativity.Special.ChargedParticle.Energy
 public import PhyslibAlpha.Relativity.Special.ChargedParticle.EquationOfMotion
 public import PhyslibAlpha.Relativity.Special.ChargedParticle.FourVelocity
 public import PhyslibAlpha.Relativity.Special.ChargedParticle.Momentum
+public import PhyslibAlpha.Relativity.Special.NullVanishingTensor
 public import PhyslibAlpha.Relativity.Special.Worldline.Basic
 public import PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Basic
 public import PhyslibAlpha.Relativity.Tensors.ComplexTensor.Metrics.Pre
